@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to Our Newsletter</title>
+    <style>
+        body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+        table { border-collapse: collapse !important; }
+        body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
+        .container { width: 100%; max-width: 600px; margin: 0 auto; }
+        .header { background-color: #f8f9fa; padding: 30px 20px; text-align: center; }
+        .content { padding: 30px 20px; background-color: #ffffff; }
+        .footer { padding: 20px; background-color: #f8f9fa; text-align: center; font-size: 12px; color: #6c757d; }
+        .btn { display: inline-block; padding: 12px 24px; background-color: #007bff; color: #ffffff; text-decoration: none; border-radius: 4px; font-weight: bold; }
+        .social-icons a { margin: 0 10px; }
+    </style>
+</head>
+<body style="background-color: #e9ecef;">
+    <table class="container" cellpadding="0" cellspacing="0" border="0">
+        <!-- Header -->
+        <tr>
+            <td class="header">
+                <h1 style="color: #343a40; margin: 10px 0;">Welcome to the Community!</h1>
+            </td>
+        </tr>
+        
+        <!-- Main Content -->
+        <tr>
+            <td class="content">
+                <p style="font-size: 16px; line-height: 1.6;">Hi there,</p>
+                
+                <p style="font-size: 16px; line-height: 1.6;">
+                    Thank you for subscribing to <strong>Our Newsletter</strong>! We're thrilled to have you join our community.
+                </p>
+                
+                <p style="font-size: 16px; line-height: 1.6;">
+                    Here's what you can expect from us:
+                </p>
+                
+                <ul style="font-size: 16px; line-height: 1.6;">
+                    <li>📬 Weekly updates with our latest articles</li>
+                    <li>✨ Exclusive content and subscriber-only resources</li>
+                    <li>🎁 Early access to new features and events</li>
+                    <li>💡 Curated insights on our topics</li>
+                </ul>
+                
+                <p style="font-size: 16px; line-height: 1.6; margin-top: 25px;">
+                    <strong>Ready to dive in?</strong> Check out our most popular post this month:
+                </p>
+                
+                <table cellpadding="0" cellspacing="0" border="0" style="margin: 20px 0;">
+                    <tr>
+                        <td align="center">
+                            <a href="{{ popular_post_url }}" class="btn">Read Our Featured Article</a>
+                        </td>
+                    </tr>
+                </table>
+                
+                <p style="font-size: 16px; line-height: 1.6;">
+                    Have questions or suggestions? Reply to this email – we'd love to hear from you!
+                </p>
+            </td>
+        </tr>
+        
+        <!-- Social Media Section -->
+        <tr>
+            <td style="background-color: #f8f9fa; padding: 20px; text-align: center;">
+                <p style="margin: 0 0 15px; font-size: 14px;">Connect with us:</p>
+                <div class="social-icons">
+                    <a href="{{ facebook_url }}"><img src="https://i.imgur.com/kXz0e8t.png" width="32" alt="Facebook"></a>
+                    <a href="{{ twitter_url }}"><img src="https://i.imgur.com/5lT3eQG.png" width="32" alt="Twitter"></a>
+                    <a href="{{ instagram_url }}"><img src="https://i.imgur.com/7w8nL4m.png" width="32" alt="Instagram"></a>
+                    <a href="{{ linkedin_url }}"><img src="https://i.imgur.com/0s7Y1d5.png" width="32" alt="LinkedIn"></a>
+                </div>
+            </td>
+        </tr>
+        
+        <!-- Footer -->
+        <tr>
+            <td class="footer">
+                <p style="margin: 0;">
+                    Our Newsletter | {{ base_url }}<br>
+                    {{ physical_address }}
+                </p>
+                <p style="margin: 15px 0 0;">
+                    You're receiving this email because you subscribed to Our Newsletter.<br>
+                    <a href="{{ unsubscribe_url }}" style="color: #6c757d;">Unsubscribe</a> | 
+                    <a href="{{ preferences_url }}" style="color: #6c757d;">Manage Preferences</a>
+                </p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,382 @@
+/* css/Terms.css */
+
+.terms-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+  overflow: hidden;
+  height: 100vh;
+}
+
+.terms-container.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.terms-sidebar {
+  width: 300px;
+  background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+  color: white;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  z-index: 10;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.sidebar-header {
+  margin-bottom: 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.logo-icon {
+  font-size: 28px;
+  margin-right: 12px;
+}
+
+.logo h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.sidebar-header p {
+  font-size: 16px;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* Custom scrollbar for sidebar */
+.sidebar-nav::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-nav::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.sidebar-nav h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.sidebar-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-nav li {
+  margin-bottom: 8px;
+}
+
+.sidebar-nav button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 12px 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.sidebar-nav button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-nav button.active {
+  background: rgba(255, 255, 255, 0.3);
+  font-weight: 600;
+}
+
+.nav-icon {
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.back-button {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.terms-content {
+  flex: 1;
+  padding: 40px;
+  max-width: 1200px;
+  background: white;
+  height: 100%;
+  overflow-y: auto;
+  padding-right: 20px;
+}
+
+/* Custom scrollbar for content */
+.terms-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.terms-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.terms-content::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.terms-content::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.terms-header {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.terms-header h1 {
+  color: #2c3e50;
+  margin: 0 0 10px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.terms-header p {
+  color: #7f8c8d;
+  margin: 0;
+  font-size: 16px;
+}
+
+.terms-intro {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  border-left: 4px solid #3498db;
+}
+
+.terms-intro p {
+  margin: 0 0 10px;
+  line-height: 1.6;
+  color: #34495e;
+}
+
+.terms-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.terms-section {
+  margin-bottom: 40px;
+  scroll-margin-top: 80px;
+}
+
+.terms-section h2 {
+  color: #2c3e50;
+  margin: 0 0 20px;
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+}
+
+.section-icon {
+  margin-right: 12px;
+  font-size: 22px;
+}
+
+.terms-section h3 {
+  color: #34495e;
+  margin: 25px 0 15px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.terms-section p {
+  margin: 0 0 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.terms-section ul {
+  margin: 0 0 15px;
+  padding-left: 25px;
+}
+
+.terms-section li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: #555;
+}
+
+.contact-info {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.contact-info p {
+  margin: 0 0 10px;
+}
+
+.contact-info p:last-child {
+  margin-bottom: 0;
+}
+
+.terms-footer {
+  margin-top: 60px;
+  padding-top: 30px;
+  border-top: 1px solid #e0e0e0;
+  text-align: center;
+}
+
+.terms-footer p {
+  color: #7f8c8d;
+  margin: 0 0 20px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #2980b9;
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .terms-content {
+    padding: 30px;
+  }
+  
+  .terms-sidebar {
+    width: 280px;
+    padding: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .terms-container {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .terms-sidebar {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    overflow: visible;
+  }
+  
+  .sidebar-nav {
+    overflow: visible;
+    padding-right: 0;
+  }
+  
+  .terms-content {
+    height: auto;
+    padding: 20px;
+    overflow: visible;
+  }
+  
+  .terms-header h1 {
+    font-size: 28px;
+  }
+  
+  .terms-section h2 {
+    font-size: 22px;
+  }
+  
+  .terms-section h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .terms-sidebar {
+    padding: 15px;
+  }
+  
+  .terms-content {
+    padding: 15px;
+  }
+  
+  .terms-header h1 {
+    font-size: 24px;
+  }
+  
+  .terms-section h2 {
+    font-size: 20px;
+  }
+  
+  .terms-section h3 {
+    font-size: 16px;
+  }
+  
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+

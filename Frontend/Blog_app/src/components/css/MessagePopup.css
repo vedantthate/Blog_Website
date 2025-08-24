@@ -1,0 +1,216 @@
+/* src/components/css/MessagePopup.css */
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.popup-message {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  padding: 0;
+  min-width: 300px;
+  max-width: 500px;
+  animation: slideUp 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.popup-message.success {
+  border-top: 4px solid #2ecc71;
+}
+
+.popup-message.error {
+  border-top: 4px solid #e74c3c;
+}
+
+.popup-message.warning {
+  border-top: 4px solid #f39c12;
+}
+
+.popup-message.info {
+  border-top: 4px solid #3498db;
+}
+
+.popup-icon {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.popup-message.success .popup-icon {
+  background: #2ecc71;
+}
+
+.popup-message.error .popup-icon {
+  background: #e74c3c;
+}
+
+.popup-message.warning .popup-icon {
+  background: #f39c12;
+}
+
+.popup-message.info .popup-icon {
+  background: #3498db;
+}
+
+.popup-content {
+  padding: 20px 20px 20px 70px;
+}
+
+.popup-content h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.popup-message.success .popup-content h3 {
+  color: #2ecc71;
+}
+
+.popup-message.error .popup-content h3 {
+  color: #e74c3c;
+}
+
+.popup-message.warning .popup-content h3 {
+  color: #f39c12;
+}
+
+.popup-message.info .popup-content h3 {
+  color: #3498db;
+}
+
+.popup-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.popup-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #aaa;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.popup-close:hover {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.popup-timer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.timer-bar {
+  height: 100%;
+  transition: width 1s linear;
+}
+
+.popup-message.success .timer-bar {
+  background: #2ecc71;
+}
+
+.popup-message.error .timer-bar {
+  background: #e74c3c;
+}
+
+.popup-message.warning .timer-bar {
+  background: #f39c12;
+}
+
+.popup-message.info .timer-bar {
+  background: #3498db;
+}
+
+.timer-text {
+  position: absolute;
+  bottom: 8px;
+  right: 15px;
+  font-size: 12px;
+  color: #999;
+  font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .popup-message {
+    min-width: 280px;
+    margin: 0 20px;
+  }
+  
+  .popup-content {
+    padding: 15px 15px 15px 60px;
+  }
+  
+  .popup-content h3 {
+    font-size: 16px;
+  }
+  
+  .popup-content p {
+    font-size: 13px;
+  }
+  
+  .popup-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+  
+  .timer-text {
+    bottom: 6px;
+    font-size: 11px;
+  }
+}
